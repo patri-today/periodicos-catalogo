@@ -1,5 +1,5 @@
 {
-"version": 20261228,
+"version": 20261229,
 "newspapers": [
   {"id": 0, "name": "El Mundo", "url": "https://www.elmundo.es/", "countryCode": "ES", "categoryId": 1, "language": "es", "rssUrl": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"},
   {"id": 1, "name": "El Pais", "url": "https://elpais.com/", "countryCode": "ES", "categoryId": 1, "language": "es", "rssUrl": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"},
@@ -15,7 +15,7 @@
   {"id": 11, "name": "El Diario Nueva York", "url": "https://eldiariony.com/", "countryCode": "US", "categoryId": 1, "language": "es", "rssUrl": "https://eldiariony.com/feed/"},
   {"id": 12, "name": "La Nación (Argentina)", "url": "https://www.lanacion.com.ar/", "countryCode": "AR", "categoryId": 1, "language": "es", "rssUrl": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/"},
   {"id": 13, "name": "NHK", "url": "https://www3.nhk.or.jp/nhkworld/es/news/", "countryCode": "JP", "categoryId": 1, "language": "es"},
-  {"id": 14, "name": "Deutsche Welle", "url": "https://www.dw.com/es/", "countryCode": "DE", "categoryId": 1, "language": "es"},
+  {"id": 14, "name": "Deutsche Welle", "url": "https://www.dw.com/es/", "countryCode": "DE", "categoryId": 1, "language": "es", "rssUrl": "https://rss.dw.com/rdf/rss-sp-all"},
   {"id": 15, "name": "El Espectador", "url": "https://www.elespectador.com/", "countryCode": "CO", "categoryId": 1, "language": "es", "rssUrl": "https://www.elespectador.com/arc/outboundfeeds/discover/"},
   {"id": 16, "name": "El Universal (México)", "url": "https://www.eluniversal.com.mx/", "countryCode": "MX", "categoryId": 1, "language": "es", "rssUrl": "https://news.google.com/rss/search?q=site:eluniversal.com.mx&hl=es-419&gl=MX&ceid=MX:es-419"},
   {"id": 17, "name": "La Tercera", "url": "https://www.latercera.com/", "countryCode": "CL", "categoryId": 1, "language": "es", "rssUrl": "https://www.latercera.com/rss"},
