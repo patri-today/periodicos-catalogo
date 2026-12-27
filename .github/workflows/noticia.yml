@@ -1,0 +1,35 @@
+# Elige la noticia del día de cada país y la publica en noticias.json.
+name: Noticia del día
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: noticia
+jobs:
+  elegir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - run: dart pub get
+        working-directory: noticia
+      - run: dart run elegir.dart ..
+        working-directory: noticia
+      - name: Publicar si ha cambiado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add noticias.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Noticia del día'
+          git pull --rebase
+          git push
+          # Lo que sube el propio GitHub Actions no siempre actualiza la web.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
